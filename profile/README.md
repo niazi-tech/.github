@@ -31,6 +31,8 @@ Founded by **[Jamshaid Khan Niazi](https://github.com/jamshaidkhanniazi5965-ship
 | **SleyMart**: fashion dropshipping store | International | Jamshaid Khan Niazi | [View](https://github.com/jamshaidkhanniazi5965-ship-it/SleyMart-Shopify-Store-Showcase) |
 | **We Decorate Kakes**: retail and wholesale store for a bakery *(in progress)* | International | Jamshaid Khan Niazi | [View](https://github.com/jamshaidkhanniazi5965-ship-it/wdk-shopify-showcase) |
 | **PetLuxe Cart**: pet store for dogs and cats | 🇨🇦 Canada | Jamshaid Khan Niazi | [Portfolio](https://jamshaidkhanniazi5965-ship-it.github.io) |
+| **Zenqora**: travel, kitchen and electronics essentials | 🇨🇦 Canada | Jamshaid Khan Niazi | [View](https://github.com/jamshaidkhanniazi5965-ship-it/zenqora-shopify-showcase) |
+| **Easy Shop**: home decor, kitchen tools and phone accessories | 🇨🇦 Canada | Jamshaid Khan Niazi | [View](https://github.com/jamshaidkhanniazi5965-ship-it/easyshop-shopify-showcase) |
 
 ## 📱 Apps
 
@@ -38,6 +40,7 @@ Founded by **[Jamshaid Khan Niazi](https://github.com/jamshaidkhanniazi5965-ship
 |---|---|---|---|
 | **Cric Vibes Live**: cricket app with live scores, rankings and stats, on Google Play | Niazi Tech product | Jamshaid Khan Niazi | [View](https://github.com/jamshaidkhanniazi5965-ship-it/Cric-Vibes-Live-app-showcase) |
 | **Lateef Book Depo Shop Manager**: point-of-sale, inventory and credit system for a stationery shop | 🇵🇰 Client project | Jamshaid Khan Niazi | [View](https://github.com/jamshaidkhanniazi5965-ship-it/lateef-book-depo-shop-manager) |
+| **DWAS**: voice-first Urdu and English app for booking skilled workers | Hackathon project (Capital Youth Expo 2026) | Jamshaid Khan Niazi (team lead) with Ali Husnain and Wasif Ali Khan | [View](https://github.com/jamshaidkhanniazi5965-ship-it/DWAS_Project) |
 
 ---
 
