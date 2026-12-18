@@ -28,8 +28,8 @@ Founded by **[Jamshaid Khan Niazi](https://github.com/jamshaidkhanniazi5965-ship
 |---|---|---|---|
 | **BuyBee**: iPad and tablet cases, chargers and earbuds | 🇨🇦 Canada | Jamshaid Khan Niazi | [View](https://github.com/jamshaidkhanniazi5965-ship-it/BuyBee_Shopify_Store_Showcase) |
 | **SupplyMate**: B2B store for PET cans and can sealing machines | 🇦🇺 Australia | Jamshaid Khan Niazi | [View](https://github.com/jamshaidkhanniazi5965-ship-it/SupplyMart_Shopify_Store_Showcase) |
-| **SleyMart**: fashion dropshipping store | International | Jamshaid Khan Niazi | [View](https://github.com/jamshaidkhanniazi5965-ship-it/SleyMart-Shopify-Store-Showcase) |
-| **We Decorate Kakes**: retail and wholesale store for a bakery *(in progress)* | International | Jamshaid Khan Niazi | [View](https://github.com/jamshaidkhanniazi5965-ship-it/wdk-shopify-showcase) |
+| **SleyMart**: fashion dropshipping store | 🇺🇸 USA | Jamshaid Khan Niazi | [View](https://github.com/jamshaidkhanniazi5965-ship-it/SleyMart-Shopify-Store-Showcase) |
+| **We Decorate Kakes**: retail and wholesale store for a bakery *(in progress)* | 🇺🇸 USA | Jamshaid Khan Niazi | [View](https://github.com/jamshaidkhanniazi5965-ship-it/wdk-shopify-showcase) |
 | **PetLuxe Cart**: pet store for dogs and cats | 🇨🇦 Canada | Jamshaid Khan Niazi | [Portfolio](https://jamshaidkhanniazi5965-ship-it.github.io) |
 | **Zenqora**: travel, kitchen and electronics essentials | 🇨🇦 Canada | Jamshaid Khan Niazi | [View](https://github.com/jamshaidkhanniazi5965-ship-it/zenqora-shopify-showcase) |
 | **Easy Shop**: home decor, kitchen tools and phone accessories | 🇨🇦 Canada | Jamshaid Khan Niazi | [View](https://github.com/jamshaidkhanniazi5965-ship-it/easyshop-shopify-showcase) |
