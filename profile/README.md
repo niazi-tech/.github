@@ -40,7 +40,7 @@ Founded by **[Jamshaid Khan Niazi](https://github.com/jamshaidkhanniazi5965-ship
 |---|---|---|---|
 | **Cric Vibes Live**: cricket app with live scores, rankings and stats, on Google Play | Niazi Tech product | Jamshaid Khan Niazi | [View](https://github.com/jamshaidkhanniazi5965-ship-it/Cric-Vibes-Live-app-showcase) |
 | **Lateef Book Depo Shop Manager**: point-of-sale, inventory and credit system for a stationery shop | 🇵🇰 Client project | Jamshaid Khan Niazi | [View](https://github.com/jamshaidkhanniazi5965-ship-it/lateef-book-depo-shop-manager) |
-| **DWAS**: voice-first Urdu and English app for booking skilled workers | Hackathon project (Capital Youth Expo 2026) | Jamshaid Khan Niazi (team lead) with Ali Husnain and Wasif Ali Khan | [View](https://github.com/jamshaidkhanniazi5965-ship-it/DWAS_App_Showcase) |
+| **DWAS**: voice-first Urdu and English app for booking skilled workers | Hackathon project (Capital Youth Expo 2026) | Jamshaid Khan Niazi | [View](https://github.com/jamshaidkhanniazi5965-ship-it/DWAS_App_Showcase) |
 
 ---
 
