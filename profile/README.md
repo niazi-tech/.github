@@ -1,5 +1,7 @@
 <div align="center">
 
+<img src="https://raw.githubusercontent.com/niazi-tech/.github/main/profile/logo.png" alt="Niazi Tech logo" width="140">
+
 # Niazi Tech
 
 **Websites, Shopify stores and apps for businesses in Pakistan, Australia, Canada and beyond.**
